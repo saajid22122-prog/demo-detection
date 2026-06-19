@@ -56,6 +56,8 @@ st.markdown(
 def load_model():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     model_path = os.path.join(current_dir, "fraud_model.pkl")
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    model_path = os.path.join(current_dir, "fraud_model.pkl")
     return joblib.load(model_path)
 
 try:
